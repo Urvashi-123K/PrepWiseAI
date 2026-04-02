@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Resume</title>
+</head>
+<body>
+
+<h2>Upload Resume</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <p>Title:</p>
+    <input type="text" name="title">
+
+    <p>Upload Resume:</p>
+    <input type="file" name="file" required>
+
+    <p>Round Type:</p>
+    <select name="round_type" required>
+        <option value="">Select</option>
+        <option value="HR">HR</option>
+        <option value="TECHNICAL">Technical</option>
+        <option value="BOTH">Both</option>
+    </select>
+
+    <br><br>
+    <button type="submit">Generate Questions</button>
+
+</form>
+
+</body>
+</html>

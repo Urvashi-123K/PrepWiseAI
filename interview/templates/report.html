@@ -1,0 +1,26 @@
+{% extends 'interview/base.html' %}
+
+{% block content %}
+<section class="page-section">
+    <div class="form-container">
+        <h2>Upload Audio / Video Response</h2>
+        <p>Upload your answer file. Maximum allowed duration is 5 minutes.</p>
+
+        <form method="post" enctype="multipart/form-data" class="custom-form">
+            {% csrf_token %}
+
+            <label for="media_type">Response Type</label>
+            <select name="media_type" id="media_type" required>
+                <option value="">Select type</option>
+                <option value="AUDIO">Audio</option>
+                <option value="VIDEO">Video</option>
+            </select>
+
+            <label for="file">Upload File</label>
+            <input type="file" name="file" id="file" required>
+
+            <button type="submit" class="btn primary-btn full-btn">Analyze Response</button>
+        </form>
+    </div>
+</section>
+{% endblock %}

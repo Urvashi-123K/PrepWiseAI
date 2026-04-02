@@ -1,0 +1,61 @@
+{% extends 'interview/base.html' %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="hero-left">
+        <h1>AI Powered Smart <br> Interview Simulator</h1>
+        <p>
+            Upload your resume, get personalized HR and technical questions,
+            practice with audio or video, and receive a smart performance report.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="{% url 'upload_resume' %}" class="btn btn-primary">Start Practice</a>
+            <a href="#features" class="btn btn-outline">Explore Features</a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="hero-image-card">
+            <img src="{% static 'interview/images/interview-hero.png' %}" alt="PrepWise AI">
+        </div>
+
+        <div class="floating-card">
+            <h3>PrepWise AI</h3>
+            <p>Practice smarter. Perform better.</p>
+            <ul>
+                <li>Resume Based Questions</li>
+                <li>HR + Technical Rounds</li>
+                <li>Video/Audio Analysis</li>
+                <li>Instant Report</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="feature-section" id="features">
+    <h2>How It Works</h2>
+
+    <div class="feature-grid">
+        <div class="feature-box">
+            <h3>1. Upload Resume</h3>
+            <p>Upload your resume and let AI understand your profile and skills.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>2. Get Questions</h3>
+            <p>AI generates HR and technical interview questions automatically.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>3. Upload Answer</h3>
+            <p>Answer using audio or video within the allowed 5-minute duration.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>4. AI Report</h3>
+            <p>Get feedback on grammar, fluency, clarity, body language and more.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends 'interview/base.html' %}
+
+{% block content %}
+<section class="page-section">
+    <div class="content-box">
+        <h2>Your Generated Interview Questions</h2>
+
+        {% if resume %}
+            <p><strong>Resume Title:</strong> {{ resume.title }}</p>
+            <p><strong>Round Type:</strong> {{ resume.round_type }}</p>
+        {% endif %}
+
+        {% if questions %}
+            <div class="question-list">
+                {% for question in questions %}
+                    <div class="question-item">
+                        <span>{{ forloop.counter }}.</span>
+                        <p>{{ question }}</p>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>No questions generated yet.</p>
+        {% endif %}
+
+        <div class="center-btn" style="margin-top: 20px;">
+            <a href="{% url 'upload_response' %}" class="btn primary-btn">Upload Response</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

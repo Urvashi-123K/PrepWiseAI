@@ -1,0 +1,74 @@
+{% extends 'interview/base.html' %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-left">
+        <h1>AI Powered Smart Interview Simulator</h1>
+        <p>
+            Upload your resume, get personalized HR and technical questions,
+            answer with audio or video, and receive a smart performance report.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="{% url 'upload_resume' %}" class="btn primary-btn">Start Practice</a>
+            <a href="#features" class="btn secondary-btn">Explore Features</a>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="hero-card">
+            <h3>PrepWise AI</h3>
+            <p>Practice smarter. Perform better.</p>
+            <ul>
+                <li>Resume Based Questions</li>
+                <li>HR + Technical Rounds</li>
+                <li>Video/Audio Analysis</li>
+                <li>Instant Report</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <h2>How It Works</h2>
+
+    <div class="feature-grid">
+        <div class="feature-box">
+            <h3>1. Upload Resume</h3>
+            <p>Upload your resume and let AI understand your skills and profile.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>2. Get Questions</h3>
+            <p>AI generates HR and technical interview questions based on your resume.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>3. Submit Response</h3>
+            <p>Upload your video or audio answer within 5 minutes.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>4. AI Analysis</h3>
+            <p>Get feedback on fluency, grammar, clarity, body language and concise answers.</p>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-box">
+        <h2>HR + Technical</h2>
+        <p>Multiple interview round support</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>5 Minutes</h2>
+        <p>Maximum response duration</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>AI Report</h2>
+        <p>Performance based smart feedback</p>
+    </div>
+</section>
+{% endblock %}
